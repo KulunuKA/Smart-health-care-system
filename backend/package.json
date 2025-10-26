@@ -5,8 +5,8 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js",
-    "start": "cross-env STRIPE_SECRETE_KEY=sk_test_51SMHYuRdySyDI9XchRsKQOVRBQsaZQWWO91b7BIFwRnvZisjo7Cjln8dDfSMaLUU6a0YBSQF319oawYas8kMH2P600arfVFAAH node server.js"
+    "dev": "node init && nodemon server.js",
+    "start": "node init && cross-env STRIPE_SECRETE_KEY=sk_test_51SMHYuRdySyDI9XchRsKQOVRBQsaZQWWO91b7BIFwRnvZisjo7Cjln8dDfSMaLUU6a0YBSQF319oawYas8kMH2P600arfVFAAH node server.js"
   },
   "keywords": [],
   "author": "",
